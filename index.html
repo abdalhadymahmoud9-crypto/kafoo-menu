@@ -44,69 +44,75 @@ window.MENU = {
   "radius": 20
  },
  "categories": [
-  {
-   "name": "القهوة",
-   "kicker": "كفو كافيه",
-   "sub": "سخنة وباردة",
-   "theme": {
-    "bg": "#E4EEF4",
-    "ink": "#0F2A3D",
-    "muted": "#5A7587",
-    "accent": "#1E4E73",
-    "on": "#FFFFFF",
-    "line": "rgba(15,42,61,.16)"
-   },
-   "items": [
-    {
-     "name": "قهوة عربي",
-     "en": "Arabic Coffee",
-     "desc": "فنجان قهوة عربي",
-     "photo": "photos/01.jpg"
-    },
-    {
-     "name": "قهوة سخنة",
-     "en": "Hot Coffee",
-     "photo": "photos/02.jpg"
-    },
-    {
-     "name": "قهوة مثلجة",
-     "en": "Iced Coffee",
-     "photo": "photos/03.jpg"
-    }
-   ]
+ {
+  "name": "القهوة",
+  "kicker": "كفو كافيه",
+  "sub": "سخنة وباردة",
+  "theme": {
+   "bg": "#E4EEF4",
+   "ink": "#0F2A3D",
+   "muted": "#5A7587",
+   "accent": "#1E4E73",
+   "on": "#FFFFFF",
+   "line": "rgba(15,42,61,.16)"
   },
-  {
-   "name": "الجديد في كفو",
-   "kicker": "New",
-   "sub": "أصناف جديدة",
-   "theme": {
-    "bg": "#123246",
-    "ink": "#EEF3F6",
-    "muted": "#A9BECC",
-    "accent": "#7FB6DB",
-    "on": "#08202E",
-    "line": "rgba(238,243,246,.16)"
+  "items": [
+   {
+    "name": "قهوة عربي",
+    "en": "Arabic Coffee",
+    "desc": "فنجان قهوة عربي",
+    "photo": "photos/01.jpg",
+    "price": 45
    },
-   "items": [
-    {
-     "name": "ترامسيو لاتيه",
-     "en": "Tiramisu Latte",
-     "tag": "جديد",
-     "photo": "photos/04.jpg"
-    },
-    {
-     "name": "بوبي بو مانجا",
-     "tag": "جديد",
-     "photo": "photos/05.jpg"
-    },
-    {
-     "name": "حلويات كفو الجديدة",
-     "tag": "جديد",
-     "photo": "photos/06.jpg"
-    }
-   ]
-  }
- ]
+   {
+    "name": "قهوة سخنة",
+    "en": "Hot Coffee",
+    "photo": "photos/02.jpg",
+    "price": 45
+   },
+   {
+    "name": "قهوة مثلجة",
+    "en": "Iced Coffee",
+    "photo": "photos/03.jpg",
+    "price": 45
+   }
+  ]
+ },
+ {
+  "name": "الجديد في كفو",
+  "kicker": "New",
+  "sub": "أصناف جديدة",
+  "theme": {
+   "bg": "#123246",
+   "ink": "#EEF3F6",
+   "muted": "#A9BECC",
+   "accent": "#7FB6DB",
+   "on": "#08202E",
+   "line": "rgba(238,243,246,.16)"
+  },
+  "items": [
+   {
+    "name": "ترامسيو لاتيه",
+    "en": "Tiramisu Latte",
+    "tag": "جديد",
+    "photo": "photos/04.jpg",
+    "price": 45
+   },
+   {
+    "name": "بوبي بو مانجا",
+    "tag": "جديد",
+    "photo": "photos/05.jpg",
+    "price": 60
+   },
+   {
+    "name": "حلويات كفو الجديدة",
+    "tag": "جديد",
+    "photo": "photos/06.jpg",
+    "price": 95
+   }
+  ]
+ }
+]
 };
 </script>
 
@@ -372,7 +378,8 @@ window.MENU = {
 
   <div class="wrap menu" id="menu"></div>
 
-  <footer class="foot wrap">
+  <section style="max-width:900px;margin:18px auto;padding:22px 18px;border-radius:16px;background:#efe6d6;color:#3a2f22"><h2 style="margin:0 0 10px;font-size:20px">الأسعار دي أسعار تجريبية</h2><p style="margin:0;line-height:1.9;font-size:15px">الأصناف والأسعار المكتوبة فوق أمثلة للعرض بس، ومش أسعار رسمية من المكان. المنيو الحقيقي وأسعاره بيجي من صاحب المكان نفسه - كلمنا على واتساب وهنبعتلك المنيو الرسمي، وأول ما يوصلنا بنستبدل الصفحة بالأسعار الحقيقية.</p></section>
+<footer class="foot wrap">
     <div class="foot-card" id="foot"></div>
   </footer>
 </main>
